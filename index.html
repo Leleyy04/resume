@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MY JS RESUME</title>
+        <style>
+            body {
+                font-family: 'Times New Roman', Times, serif;
+                padding: 20px;
+                display: flex;
+                justify-content: center;
+            }
+            
+            .resume {
+                width: 210mm;
+                min-height: 297mm;
+                padding: 20mm;
+                border: 1px solid #333;
+            }
+            
+            .header {
+                display: flex;
+                align-items: center;
+                margin-bottom: 20px;
+                padding-bottom: 15px;
+            }
+            
+            .photo-container {
+                width: 150px;
+                height: 150px;
+                margin-left: 30px;
+            }
+            
+            .photo-container img {
+                width: 100%;
+                height: 100%;
+                border: 2px solid #333;
+                object-fit: cover;
+            }
+            
+            .header-info {
+                flex-grow: 1;
+            }
+            
+            h1 {
+                margin: 0 0 10px 0;
+                font-size: 28px;
+            }
+            
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .contact-info p, .section p, li {
+                font-size: 14px;
+            }
+            
+            h2 {
+                margin: 20px 0 10px 0;
+                padding-bottom: 5px;
+                border-bottom: 2px solid #000;
+                font-size: 18px;
+                text-transform: uppercase;
+            }
+            
+            .section {
+                margin-bottom: 25px;
+            }
+            
+            ul {
+                list-style-type: square;
+                padding-left: 25px;
+                margin: 10px 0;
+            }
+            
+            li {
+                margin-bottom: 8px;
+            }
+            
+            hr {
+                border: none;
+                height: 2px;
+                background: #000;
+                margin: 20px 0;
+            }
+            
+            .education-item {
+                margin-bottom: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="resume">
+            <div class="header">
+                <div class="header-info">
+                    <script>
+                        var name = "TABILIN LYNNARD D";
+                        var role = "WEB DEVELOPER";
+                        var email = "lynnardtabilin04@gmail.com";
+                        var phone = "0906-171-4508";
+                        
+                        document.write("<h1>" + name + "</h1>");
+                        document.write("<div class='contact-info'>");
+                        document.write("<p><strong>Position:</strong> " + role + "</p>");
+                        document.write("<p><strong>Email:</strong> " + email + "</p>");
+                        document.write("<p><strong>Phone:</strong> " + phone + "</p>");
+                        document.write("</div>");
+                    </script>
+                </div>
+                
+                <div class="photo-container">
+                    <img src="ELEYHAHA copy.jpg" alt="Profile Picture">
+                </div>
+            </div>
+            
+            <hr>
+            
+            <div class="section">
+                <h2>OBJECTIVE</h2>
+                <script>
+                    var experienceYears = 2;
+                    var objectiveText = "As a " + experienceYears + " year BSIT student, my objective is to gain and learn more about web development. I aim to enhance my programming skills and contribute to meaningful projects while continuing my education in Information Technology.";
+                    
+                    document.write("<p>" + objectiveText + "</p>");
+                </script>
+            </div>
+            
+            <hr>
+            
+            <div class="section">
+                <h2>SKILLS</h2>
+                <div class="skills-list">
+                    <script>
+                        var skills = ["BASIC HTML", "BASIC CSS", "BASIC JAVASCRIPT"];
+                        
+                        document.write("<ul>");
+                        
+                            document.write("<li>" + skills + "</li>");
+                        
+                        document.write("</ul>");
+                    </script>
+                </div>
+            </div>
+            
+            <hr>
+            
+            <div class="section">
+                <h2>EDUCATION</h2>
+                <div class="education-item">
+                    <script>
+                        var university = "PAMPANGA STATE AGRICULTURAL UNIVERSITY";
+                        
+                        document.write("<p><strong>" + university + "</strong></p>");
+                        document.write("<p>" + 2024 + " - " + 2026 + " </p>");
+                        document.write("<p>Bachelor of Science in Information Technology</p>");
+                    </script>
+                </div>
+                
+                <div class="education-item">
+                    <script>
+                        var highSchool = "NICANOR DAVID VERGARA HIGH SCHOOL";
+                        
+                        document.write("<p><strong>" + highSchool + "</strong></p>");
+                        document.write("<p>" + 2018 + " - " + 2024 + " </p>");
+                        document.write("<p>TVL</p>");
+                    </script>
+                </div>
+            </div>
+            
+            <script>
+                console.log("Resume loaded successfully!");
+                console.log("Name:", name);
+                console.log("Skills:", skills.join(", "));
+                console.log("Email:", email);
+                console.log("Phone:", phone);
+                console.log("University:", university);
+                console.log("Possition:", role);
+
+            </script>
+        </div>
+    </body>
+</html> 
